@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8f5;
+    color: #333;
+}
+
+/* MENU FIXO */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #ffdee1;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+}
+nav a {
+    text-decoration: none;
+    color: #c72c41;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #8a1527;
+}
+
+/* HERO BANNER */
+.hero {
+    height: 80vh;
+    background: url("https://via.placeholder.com/1200x800?text=Sua+Foto+Aqui") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+}
+.hero-text {
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* CARDS */
+#momentos {
+    padding: 50px 20px;
+    text-align: center;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: 300px;
+}
+.card img {
+    width: 100%;
+    height: auto;
+}
+.card p {
+    padding: 15px;
+}
+
+/* VIDEOS */
+#videos {
+    padding: 50px 20px;
+    text-align: center;
+}
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.video-container iframe {
+    width: 350px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+/* MENSAGEM */
+#mensagem {
+    padding: 50px 20px;
+    background: #ffdee1;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+/* RODAPÉ */
+footer {
+    background: #c72c41;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
